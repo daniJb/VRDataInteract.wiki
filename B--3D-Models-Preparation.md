@@ -1,0 +1,1 @@
+In the following we'll outline the necessary steps on how to extract a texture image out of a texture mapped ply model. in other words, how to treat a ply file to be read as an obj file with a png texture map and an mtl materials library file information file.
