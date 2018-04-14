@@ -7,7 +7,7 @@ VRDataInteract is a windows platform dependent application. To install and run; 
 
 3- The application is windows 10 compatible. Make sure you place the launching app on the same hard drive partition (e.g., C:// or D://) as the one where your data reside.
 
-4- Follow the guidelines in sections **a** and **b** prior to using the software. 
+4- Follow the guidelines in sections **A** and **B** prior to using the software. 
 
 There are particular settings that need to be checked against the targeted data in order to prepare it for VR Data Interact import functions. They will be explained in two independent sections: **Stack Interact prerequisites** and **3D models preparation**.
 
