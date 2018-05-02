@@ -1,4 +1,4 @@
-VRDataInteract is a windows platform dependent application. To install and run; few dependencies / prerequisites need to be met.
+VRDataInteract is a windows platform dependent application developed using the Unity Engine (version 5.6.3f). To install and run; few dependencies / prerequisites need to be met.
 
 # Prerequisites: 
 1- The application requires the presence of a working HTC VIVE setup ( see link [here](https://support.steampowered.com/kb_article.php?ref=2001-UXCM-4439))
